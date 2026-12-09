@@ -4,9 +4,17 @@
 
 
 
-
-
 put inside the requirements.txt file
+
+```
+python3.14
+
+--index-url https://download.pytorch.org/whl/cpu
+
+torch==2.15.0+cpu
+
+```
+
 
 ```
 python3.11
